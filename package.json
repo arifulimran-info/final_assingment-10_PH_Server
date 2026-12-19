@@ -1,0 +1,29 @@
+{
+  "name": "caterpro-server",
+  "version": "1.0.0",
+  "description": "CaterPro - Catering Service Management Platform (Express + MongoDB API)",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node scripts/seed.js",
+    "set-role": "node scripts/set-role.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jose": "^6.3.1",
+    "mongodb": "^7.10.1",
+    "morgan": "^1.12.1",
+    "stripe": "^23.4.0",
+    "zod": "^3.25.76"
+  }
+}
