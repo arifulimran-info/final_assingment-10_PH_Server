@@ -1,6 +1,12 @@
-# CaterPro – Server (Express + MongoDB API)
+Live Client Link: https://clientfinalassingment10.vercel.app
+Live Server Link: https://serverfristfinalassingment10.vercel.app
+Repo Client Link: https://github.com/arifulimran-info/final_assingment-10_PH_Client
+Repo Server Link: https://github.com/arifulimran-info/frist-final-assingment-10-PH-server
 
-**Live API URL:** `https://YOUR-SERVER.vercel.app`  ·  **Live site:** `https://YOUR-CLIENT.vercel.app`  ·  **Client repo:** `<client repo link>`
+Admin Email: admin@email.com
+Admin Password: Aa123456789
+Manager Email: manager@email.com
+Manager Password: Aa123456789
 
 CaterPro is an online catering marketplace. Customers browse fixed-price catering packages, book events, and **pay only after the service is completed**. Catering managers run their business from a dashboard, and admins govern the whole platform. This repository is the REST API that powers it.
 
